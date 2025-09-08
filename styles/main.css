@@ -1,0 +1,14 @@
+.size35{
+    font-size: 35;
+    text-align: center;
+    color: aqua;
+}
+.color-green{
+    caret-color: rgb(9, 231, 9);
+}
+.color-black{
+    color: rgb(20, 19, 19);
+}
+#main-text{
+    color: blue;
+}
